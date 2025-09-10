@@ -47,17 +47,23 @@ The system stores user information in **text files (`bank.txt`, `bill.txt`)**, a
 ## 🚀 How to Build & Run  
 
 ### 1. Clone the Repository  
-
-<img width="640" height="74" alt="image" src="https://github.com/user-attachments/assets/2d0e36a6-921a-441d-8432-dbf4c9444d80" />
-
+```bash
+git clone https://github.com/your-username/bank-atm-management.git
+cd bank-atm-management
+```
 ### 2. Build with CMake 
 
-<img width="640" height="109" alt="image" src="https://github.com/user-attachments/assets/ef79c427-2527-40d4-a78b-c3bf89e0047e" />
+```bash
+mkdir build
+cd build
+cmake ..
+make
+```
 
 ### 3. Run the Program 
-
-<img width="640" height="55" alt="image" src="https://github.com/user-attachments/assets/671fed2c-c801-4cf7-b51a-91aeca010fa4" />
-
+```bash
+./PRINT
+```
 ## 📂 File Details
 
 - bank.hpp → Defines bank class with shared static variables (id, pin, balance, etc.)
@@ -70,16 +76,18 @@ The system stores user information in **text files (`bank.txt`, `bill.txt`)**, a
 
 ## 📖 Example Usage
 
-1- Run the program → Choose Bank Management or ATM Management
+1. Run the program → Choose Bank Management or ATM Management
 
-2- If Bank Management → Admin logs in, then manages accounts
+2. If Bank Management → Admin logs in, then manages accounts
 
-3- If ATM Management → User logs in with ID, PIN, and password to access ATM features
+3. If ATM Management → User logs in with ID, PIN, and password to access ATM features
 
 ## 🔑 Default Admin Login (Bank Management)
-
-<img width="640" height="89" alt="image" src="https://github.com/user-attachments/assets/5e012e27-99a5-4ea5-aaa3-0c993a4e2ad5" />
-
+```bash
+Email:    bassantehab50@gmail.com
+PinCode:  12345
+Password: 11111
+```
 ## 📌 Notes
 
 - User data is saved in bank.txt as plain text.
