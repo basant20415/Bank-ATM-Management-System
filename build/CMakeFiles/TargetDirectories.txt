@@ -1,0 +1,3 @@
+/home/ubuntu/ATM_Management_System/build/CMakeFiles/PRINT.dir
+/home/ubuntu/ATM_Management_System/build/CMakeFiles/edit_cache.dir
+/home/ubuntu/ATM_Management_System/build/CMakeFiles/rebuild_cache.dir
